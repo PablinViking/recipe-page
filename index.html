@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <link rel="stylesheet" href="styles.css">
+
+  <title>Frontend Mentor | Recipe page</title>
+
+</head>
+<body>
+  
+
+  <div class="general-container">
+    <header class="banner">
+      <img
+        class="banner__img"
+        src="assets/images/image-omelette.jpeg" 
+        alt="omelette in a plate image"
+      >
+    </header>
+
+    <section class="intro">
+      <h1 class="intro__title">Simple Omelette Recipe</h1>
+      <p class="intro__info">
+        An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked
+        to perfection, optionally filled with your choice of cheese, vegetables, or meats.
+      </p>
+      <div class="intro__preparation-container">
+        <p class="intro__preparatio-title">Preparation time</p>
+
+        <ul class="intro__list">
+          <li class="intro__item intro__item--special-dot">
+            <p><span class="intro__item--bold">Total</span>: Approximately 10 minutes</p>
+          </li>
+          <li class="intro__item">
+            <span class="intro__item--bold">Preparation</span>: 5 minutes
+          </li>
+          <li class="intro__item">
+            <span class="intro__item--bold">Cooking</span>: 5 minutes
+          </li>
+        </ul>
+
+      </div>
+    </section>
+
+    <main class="recipe">
+      <div class="recipe__ingredients-container">
+        <h2 class="recipe__title">Ingredients</h2>
+        <ul class="recipe__ingredients">
+          <li class="recipe__item">2-3 large eggs</li>
+          <li class="recipe__item">Salt, to taste</li>
+          <li class="recipe__item">Pepper, to taste</li>
+          <li class="recipe__item">1 tablespoon of butter or oil</li>
+          <li class="recipe__item recipe__item--special-dot"><p>Optional fillings: cheese, diced vegetables, cooked meats, herbs</p></li>
+        </ul>
+      </div>
+      <hr class="recipe__line">
+      <div  class="recipe__instructions-container">
+        <h2 class="recipe__title">Instructions</h2>
+        <ol class="recipe__instructions">
+          <li class="recipe__point">
+            <span class="recipe__point--bold">Beat the eggs</span>: In a bowl, beat the eggs with a pinch of    salt and pepper until they are well mixed.
+            You can add a tablespoon of water or milk for a fluffier texture.
+          </li>
+          <li class="recipe__point">
+            <span class="recipe__point--bold">Heat the pan</span>: Place a non-stick frying pan over medium heat and add butter or oil.
+          </li>
+          <li class="recipe__point">
+            <span class="recipe__point--bold">Cook the omelette</span>: Once the butter is melted and bubbling, pour in the eggs. Tilt the pan to ensure
+            the eggs evenly coat the surface.
+          </li>
+          <li class="recipe__point">
+            <span class="recipe__point--bold">Add fillings (optional)</span>: When the eggs begin to set at the edges but are still slightly runny in the
+            middle, sprinkle your chosen fillings over one half of the omelette.
+          </li>
+          <li class="recipe__point">
+            <span class="recipe__point--bold">Fold and serve</span>: As the omelette continues to cook, carefully lift one edge and fold it over the
+            fillings. Let it cook for another minute, then slide it onto a plate.
+          </li>
+          <li class="recipe__point">
+            <span class="recipe__point--bold">Enjoy</span>: Serve hot, with additional salt and pepper if needed.
+          </li>
+        </ol>
+      </div>
+      <hr class="recipe__line">
+    </main>
+
+    <section class="nutricion">
+      <h2 class="nutricion__title">Nutrition</h2>
+      <p class="nutricion__info">The table below shows nutritional values per serving without the additional fillings.</p>
+      <table class="nutricion__table">
+        <tr class="nutricion__raw">
+          <td class="nutricion__type">Calories</td>
+          <td class="nutricion__value">277kcal</td>
+        </tr>
+        <tr class="nutricion__raw">
+          <td class="nutricion__type">Carbs</td>
+          <td class="nutricion__value">0g</td>
+        </tr>
+        <tr class="nutricion__raw">
+          <td class="nutricion__type">Protein</td>
+          <td class="nutricion__value">20g</td>
+        </tr>
+        <tr class="nutricion__raw">
+          <td class="nutricion__type">Fat</td>
+          <td class="nutricion__value">22g</td>
+        </tr>
+      </table>
+    </section>
+    
+  </div>
+ 
+  <footer class="attribution">
+    <p class="attribution__p">
+      Challenge by <a class="attribution__a" target="_blank" href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a class="attribution__a" target="_blank" href="https://github.com/PablinViking">Pablo Boichenko</a>.
+    </p>
+  </footer>
+</body>
+</html>

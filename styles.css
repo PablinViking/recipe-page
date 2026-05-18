@@ -1,0 +1,176 @@
+@charset "UTF-8";
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Young+Serif&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Outfit", sans-serif;
+}
+@media screen and (min-width: 768px) {
+  body {
+    background-color: hsl(30, 54%, 90%);
+  }
+}
+body .general-container {
+  padding: 30px;
+}
+@media screen and (min-width: 768px) {
+  body .general-container {
+    background-color: hsl(0, 0%, 100%);
+    width: 737px;
+    margin: 80px auto;
+    border-radius: 15px;
+    padding: 40px;
+  }
+}
+@media screen and (min-width: 1024px) {
+  body .general-container {
+    margin: 123px auto;
+  }
+}
+body .banner__img {
+  margin: -30px -30px 30px -30px;
+  width: calc(100% + 60px);
+}
+@media screen and (min-width: 768px) {
+  body .banner__img {
+    margin: 0 0 30px 0;
+    width: 100%;
+    border-radius: 12px;
+  }
+}
+body .intro {
+  margin-bottom: 32px;
+}
+body .intro__title {
+  font-family: "Young Serif", serif;
+  color: hsl(24, 5%, 18%);
+  font-size: 2.3em;
+  font-weight: 400;
+  line-height: 1em;
+  margin-bottom: 22px;
+}
+@media screen and (min-width: 768px) {
+  body .intro__title {
+    font-size: 2.55em;
+  }
+}
+body .intro__info, body .nutricion__info {
+  font-size: 1em;
+  line-height: 1.4em;
+  font-weight: 400;
+  color: hsl(30, 10%, 34%);
+  margin-bottom: 30px;
+}
+body .intro__preparation-container {
+  background-color: hsl(330, 100%, 98%);
+  padding: 24px;
+  padding-right: 30px;
+}
+body .intro__preparatio-title {
+  font-size: 1.2em;
+  font-weight: 600;
+  color: hsl(332, 51%, 32%);
+  margin-bottom: 14px;
+}
+body .intro__list, body .recipe__ingredients {
+  color: hsl(30, 10%, 34%);
+  list-style: none;
+  padding-left: 7px;
+}
+body .intro__item, body .recipe__item {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 10px;
+}
+body .intro__item::before, body .recipe__item::before {
+  content: "•";
+  display: inline-block;
+  margin-right: 24px;
+  font-size: 1.2em;
+}
+body .intro__item--special-dot, body .recipe__item--special-dot {
+  align-items: center;
+}
+body .intro__item--bold {
+  font-weight: 600;
+}
+body .recipe__title, body .nutricion__title {
+  font-family: "Young Serif", serif;
+  color: hsl(14, 45%, 36%);
+  font-size: 1.8em;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+body .recipe__ingredients {
+  padding-left: 5;
+}
+body .recipe__line {
+  height: 1px;
+  width: 100%;
+  background-color: hsl(30, 18%, 87%);
+  margin: 30px 0 28px;
+}
+body .recipe__instructions {
+  padding-left: 24px;
+}
+body .recipe__point {
+  padding-left: 16px;
+  color: hsl(30, 10%, 34%);
+  line-height: 1.5em;
+  margin-bottom: 10px;
+  font-weight: 400;
+}
+body .recipe__point::marker {
+  font-weight: 600;
+  color: hsl(14, 45%, 36%);
+}
+body .recipe__point--bold {
+  font-weight: 600;
+}
+body .nutricion__info {
+  font-size: 1.05em;
+  margin-bottom: 20px;
+}
+body .nutricion__table {
+  border-collapse: collapse;
+  width: 100%;
+}
+body .nutricion__raw:not(:last-child) {
+  border-bottom: 1px solid hsl(30, 18%, 87%);
+  margin: 12px;
+}
+body .nutricion__type {
+  padding: 12px 0 12px 32px;
+  color: hsl(30, 10%, 34%);
+}
+body .nutricion__value {
+  padding-right: 22px;
+  font-weight: 600;
+  color: hsl(14, 45%, 36%);
+}
+body .attribution {
+  text-align: center;
+  font-size: 0.8em;
+  margin: 50px 0 30px;
+}
+body .attribution__p {
+  color: hsl(14, 45%, 36%);
+}
+body .attribution__a {
+  color: hsl(24, 5%, 18%);
+}
+body .attribution__a:hover {
+  color: hsl(30, 10%, 34%);
+  transition: 150ms;
+}
+body .attribution__a:active {
+  color: hsl(332, 51%, 32%);
+  transition: 100ms;
+}
+
+/*# sourceMappingURL=styles.css.map */

@@ -1,0 +1,220 @@
+@use 'variables' as v;
+
+*{
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: v.$paragraph-font;
+
+    @media screen and (min-width:768px){
+        background-color: v.$stone-100;
+    }
+
+   
+
+    .general-container{
+        padding: 30px;
+
+        @media screen and (min-width:768px) {
+            background-color: v.$white;
+            width: 737px;
+            margin: 80px auto;
+            border-radius: 15px;
+            padding: 40px;
+        }
+
+        @media screen and (min-width:1024px){
+            margin: 123px auto;
+        }
+
+    }
+
+     .banner{
+        &__img{
+            margin: -30px -30px 30px -30px;
+            width: calc(100% + 60px);
+            
+            @media screen and (min-width:768px){
+                margin: 0 0 30px 0;
+                width: 100%;
+                border-radius: 12px;
+            }
+        }
+    }
+
+    .intro{
+        margin-bottom: 32px;
+
+        &__title{
+            font-family: v.$title-font;
+            color: v.$stone-900;
+            font-size: 2.3em;
+            font-weight: 400;
+            line-height: 1em;
+            margin-bottom: 22px;
+
+            @media screen and (min-width:768px){
+                font-size: 2.55em;
+            }
+        }
+
+        &__info{
+            font-size: 1em;
+            line-height: 1.4em;
+            font-weight: 400;
+            color: v.$stone-600;
+            margin-bottom: 30px;
+        }
+
+        &__preparation-container{
+            background-color: v.$rose-50;
+            padding: 24px;
+            padding-right: 30px;
+        }
+        
+        &__preparatio-title{
+            font-size: 1.2em;
+            font-weight: 600;
+            color: v.$rose-800;
+            margin-bottom: 14px;
+        }
+
+        &__list{
+            color: v.$stone-600;
+            list-style: none;
+            padding-left: 7px;
+        }
+
+        &__item{
+            display: flex;        
+            align-items: flex-start; 
+            margin-bottom: 10px;
+
+            &::before {
+                content: "•";
+                display: inline-block;
+                margin-right: 24px;
+                font-size: 1.2em;
+            }
+
+            &--special-dot{
+                align-items: center;
+            }
+
+            &--bold{
+                font-weight: 600;
+            }
+        }
+    }
+
+    .recipe{
+        &__title{
+            font-family: v.$title-font;
+            color: v.$brown-800;
+            font-size: 1.8em;
+            font-weight: 400;
+            margin-bottom: 20px
+        }
+
+        &__ingredients{
+            @extend .intro__list;
+            padding-left: 5;
+        }
+
+        &__item{
+            @extend .intro__item;
+
+            &--special-dot{
+                @extend .intro__item--special-dot;
+            }
+        }
+
+        &__line{
+            height: 1px;
+            width: 100%;
+            background-color: v.$stone-150;
+            margin: 30px 0 28px;
+        }
+
+        &__instructions{
+            padding-left: 24px;
+        }
+
+        &__point{
+            padding-left: 16px;
+            color: v.$stone-600;
+            line-height: 1.5em;
+            margin-bottom: 10px;
+            font-weight: 400;
+
+            &::marker{
+                font-weight: 600;
+                color: v.$brown-800;
+            }
+            
+            &--bold{
+                font-weight: 600;
+            }
+        }
+    }
+
+    .nutricion{
+        &__title{
+            @extend .recipe__title;
+        }
+
+        &__info{
+            @extend .intro__info;
+            font-size: 1.05em;
+            margin-bottom: 20px;
+        }
+
+        &__table{
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        &__raw:not(:last-child){
+            border-bottom: 1px solid v.$stone-150;
+            margin: 12px;
+        }
+
+        &__type{
+            padding: 12px 0 12px 32px;
+            color: v.$stone-600;
+        }
+
+        &__value{
+            padding-right: 22px;
+            font-weight: 600;
+            color: v.$brown-800;
+        }
+    }
+
+    .attribution{
+        text-align: center;
+        font-size: 0.8em;
+        margin: 50px 0 30px;
+
+        &__p{
+            color: v.$brown-800;
+        }
+
+        &__a{
+            color: v.$stone-900;
+
+            &:hover{
+                color: v.$stone-600;
+                transition: 150ms;
+            }
+
+            &:active{
+                color: v.$rose-800;
+                transition: 100ms;
+            }
+        }
+    }
+}
